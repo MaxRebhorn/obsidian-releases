@@ -19165,4 +19165,11 @@
     "description": "Cycle text capitalisation (lowercase, Capitalise Each Word, UPPERCASE).",
     "repo": "hardpath/obsidian-capitalise-plugin"
   }
+  {
+  "id": "quizzer",
+  "name": "Quizzer",
+  "author": "Max Rebhorn",
+  "description": "Create quizzes from notes.",
+  "repo": "MaxRebhorn/Quizzer"
+}
 ]
